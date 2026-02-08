@@ -1,0 +1,6 @@
+﻿timestamp,machine_id,shift,planned_minutes,downtime_minutes,pieces_produced,pieces_ok,cycle_time_theorique_sec
+2026-01-10 06:00,M1,matin,480,45,520,498,55
+2026-01-10 14:00,M1,après-midi,480,92,410,385,55
+2026-01-11 06:00,M2,matin,480,18,680,665,42
+2026-01-11 14:00,M2,après-midi,480,65,550,522,42
+2026-01-12 06:00,M1,matin,480,120,380,350,55

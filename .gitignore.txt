@@ -1,0 +1,81 @@
+# ────────────────────────────────────────────────
+# Python & Environnements virtuels
+# ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ────────────────────────────────────────────────
+# Bases de données locales
+# ────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+prodopti_history.db
+
+# ────────────────────────────────────────────────
+# Base vectorielle Chroma (très lourde, peut être recréée)
+# ────────────────────────────────────────────────
+chroma_db_prodopti/
+chroma.sqlite3
+*.chroma
+
+# ────────────────────────────────────────────────
+# Fichiers temporaires Streamlit / uploads
+# ────────────────────────────────────────────────
+temp.csv
+temp.pdf
+*.tmp
+*.temp
+
+# ────────────────────────────────────────────────
+# Modèles sauvegardés (scikit-learn, etc.)
+# ────────────────────────────────────────────────
+*.pkl
+*.joblib
+*.pickle
+
+# ────────────────────────────────────────────────
+# Logs et fichiers de debug
+# ────────────────────────────────────────────────
+*.log
+logs/
+
+# ────────────────────────────────────────────────
+# Éditeurs et IDE
+# ────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ────────────────────────────────────────────────
+# Système Windows
+# ────────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ────────────────────────────────────────────────
+# Ollama (pas besoin de pousser les modèles locaux)
+# ────────────────────────────────────────────────
+.ollama/
+
+# ────────────────────────────────────────────────
+# Autres fichiers inutiles
+# ────────────────────────────────────────────────
+.DS_Store
+*.swp
+*.swo
+
+# Fichiers Ansys que tu as dans ton dossier (à ignorer)
+*.db
+*.ansys
